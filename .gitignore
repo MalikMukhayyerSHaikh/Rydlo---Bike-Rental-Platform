@@ -1,0 +1,31 @@
+# Secrets
+**/application.properties
+**/application.yml
+.env
+
+# Dependencies
+**/node_modules/
+
+# Build Artifacts
+**/target/
+**/dist/
+**/build/
+
+# IDE Settings
+.idea/
+.vscode/
+*.iml
+.metadata/
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
